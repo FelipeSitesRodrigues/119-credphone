@@ -1,0 +1,7 @@
+# Só o site pronto vai pro GitHub (a Vercel serve a dist sem build).
+# O código-fonte fica no PC.
+/*
+!/dist/
+!/vercel.json
+!/.gitignore
+/dist/preview/
